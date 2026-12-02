@@ -32,6 +32,5 @@ To deploy with Vercel, import the portfolio GitHub repository and deploy it. Kee
 
 ## Contact
 
-- **Email:** [oriyon626@gmail.com](mailto:oriyon626@gmail.com)
-- **Phone:** +251 962 696 847
+- **Email:** [oriyon626@gmail.com]
 - **GitHub:** [miki-a7](https://github.com/miki-a7)
