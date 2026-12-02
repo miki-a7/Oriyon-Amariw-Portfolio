@@ -1,23 +1,37 @@
-Oriyon Amariw — Portfolio
-=========================
 
-Files:
-- index.html
-- style.css
-- assets/profile.jpg
+# Oriyon Amariw — Portfolio
 
-Projects:
-1. Best Power Website — live deployment: https://best-power-website.vercel.app/; GitHub link included.
-2. Vital Event Registration System (VERS) — frontend contribution only; GitHub link included; live URL is a placeholder until deployed.
+Personal portfolio showcasing selected web development projects, technical skills, and contact information.
 
-The project preview panels are illustrative UI mockups, not captured screenshots from the deployed project websites. Replace them with real project screenshots if available.
+## Projects
 
-To publish on Vercel:
-1. Upload the contents of this folder to your portfolio GitHub repository (keep index.html and style.css in the root).
-2. Ensure assets/profile.jpg remains in the assets folder.
-3. Import the repository into Vercel or redeploy the existing Vercel project.
-4. Add the actual live website URLs in the project cards after confirming them.
+### Best Power Website
 
-Contact:
-oriyon626@gmail.com
-+251 962 696 847
+A business website project.
+
+- **Live website:** [best-power-website.vercel.app](https://best-power-website.vercel.app/)
+- **Source code:** [GitHub repository](https://github.com/miki-a7/Best-power-website)
+
+### Vital Event Registration System (VERS)
+
+A Vital Event Registration System project. My contribution focused on the frontend.
+
+- **Source code:** [GitHub repository](https://github.com/miki-a7/Vital-Event-Registration-System)
+
+## Portfolio Files
+
+- `index.html` — portfolio page
+- `style.css` — styles and layout
+- `assets/profile.jpg` — profile photo
+
+## Deployment
+
+This portfolio is a static website and can be hosted using GitHub Pages, Vercel, or another static hosting provider.
+
+To deploy with Vercel, import the portfolio GitHub repository and deploy it. Keep `index.html` and `style.css` in the repository root, and preserve the `assets` folder so the profile image loads correctly.
+
+## Contact
+
+- **Email:** [oriyon626@gmail.com](mailto:oriyon626@gmail.com)
+- **Phone:** +251 962 696 847
+- **GitHub:** [miki-a7](https://github.com/miki-a7)
